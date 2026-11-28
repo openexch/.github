@@ -31,7 +31,6 @@ The live demo at https://trade.openexchange.dev still runs the v0.5 stack. These
 | Repo | Role |
 | ---- | ---- |
 | [`oms`](https://github.com/openexch/oms) | Order management system of the v0.5 stack |
-| [`admin`](https://github.com/openexch/admin) | Process supervision and cluster operations for one box |
 | [`trading-ui`](https://github.com/openexch/trading-ui) | Web trading interface |
 
 ## Contributing
