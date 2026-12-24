@@ -8,11 +8,11 @@ Open-source exchange infrastructure: a replicated matching engine and a replicat
 
 ## Status
 
-Current release: `v1.0.0-nightly.20261105`, a nightly prerelease. It is not intended for production use or for real funds.
+Current prerelease: `v1.0.0-rc.1` (`cluster-kit` is still tagged `v1.0.0-nightly.20261105`). It is not intended for production use or for real funds.
 
 ## v1 repositories
 
-These five repositories are released together under one version.
+These six repositories make up v1.
 
 | Repo | Language | Role |
 | ---- | -------- | ---- |
@@ -20,9 +20,8 @@ These five repositories are released together under one version.
 | [`core`](https://github.com/openexch/core) | Java 21, Aeron Cluster | Order and ledger core: order lifecycle, risk, holds and the ledger in one replicated cluster |
 | [`cluster-kit`](https://github.com/openexch/cluster-kit) | Java 21 | Cluster machinery shared by both engines: snapshot bundles, staging archives, log housekeeping |
 | [`cluster-tools`](https://github.com/openexch/cluster-tools) | C++20 | Cluster client, matching engine forwarder and settlement bridge |
+| [`gateway`](https://github.com/openexch/gateway) | C++20 | REST API, WebSocket streams, market data and order history |
 | [`tools`](https://github.com/openexch/tools) | mixed | Probe and test tooling |
-
-v1 does not have a user-facing gateway yet.
 
 ## Previous stack (v0.5)
 
