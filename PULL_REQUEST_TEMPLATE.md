@@ -9,7 +9,8 @@
 - [ ] `cluster-kit`: shared cluster machinery
 - [ ] `cluster-tools`: C++ client, forwarder, settlement bridge, projectors
 - [ ] `tools`: probe and test tooling
-- [ ] v0.5 stack (`oms`, `trading-ui`)
+- [ ] `gateway`: REST and WebSocket gateway
+- [ ] `trading-ui`: web trading screen
 - [ ] cross-cutting (CI, docs, repo config)
 
 ## Test plan
