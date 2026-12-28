@@ -12,7 +12,7 @@ Current prerelease: `v1.0.0-rc.1` (`cluster-kit` is still tagged `v1.0.0-nightly
 
 ## v1 repositories
 
-These six repositories make up v1.
+These repositories make up v1. To try the whole exchange on one machine, start with [`openexchange`](https://github.com/openexch/openexchange).
 
 | Repo | Language | Role |
 | ---- | -------- | ---- |
@@ -21,16 +21,11 @@ These six repositories make up v1.
 | [`cluster-kit`](https://github.com/openexch/cluster-kit) | Java 21 | Cluster machinery shared by both engines: snapshot bundles, staging archives, log housekeeping |
 | [`cluster-tools`](https://github.com/openexch/cluster-tools) | C++20 | Cluster client, matching engine forwarder and settlement bridge |
 | [`gateway`](https://github.com/openexch/gateway) | C++20 | REST API, WebSocket streams, market data and order history |
+| [`trading-ui`](https://github.com/openexch/trading-ui) | TypeScript, React | Web trading interface |
 | [`tools`](https://github.com/openexch/tools) | mixed | Probe and test tooling |
+| [`openexchange`](https://github.com/openexch/openexchange) | Docker Compose | The whole exchange on one machine, for evaluation |
 
-## Previous stack (v0.5)
-
-The live demo at https://trade.openexchange.dev still runs the v0.5 stack. These repositories belong to it:
-
-| Repo | Role |
-| ---- | ---- |
-| [`oms`](https://github.com/openexch/oms) | Order management system of the v0.5 stack |
-| [`trading-ui`](https://github.com/openexch/trading-ui) | Web trading interface |
+The live demo at https://trade.openexchange.dev runs this stack with test funds. [`oms`](https://github.com/openexch/oms) belongs to the earlier v0.5 stack and is no longer used.
 
 ## Contributing
 
